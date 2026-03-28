@@ -1,0 +1,14 @@
+actra:
+  label: Actra
+  permalink: /actra
+  description: Articles about the Actra policy engine
+
+governance:
+  label: Governance
+  permalink: /governance
+  description: Policy governance architecture and safety
+
+dsl:
+  label: DSL
+  permalink: /dsl
+  description: Policy DSL design and schema evolution
